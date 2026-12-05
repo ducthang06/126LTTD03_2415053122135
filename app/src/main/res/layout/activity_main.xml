@@ -15,5 +15,46 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
+    <EditText
+        android:id="@+id/edtMaQuay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Mã quay cuối do FDTAgent cấp"
+        android:inputType="text"
+        android:singleLine="true"
+        android:textSize="16sp" />
+    <EditText
+        android:id="@+id/edtHoTen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập họ tên theo chủ thể"
+        android:inputType="textPersonName" />
+    <EditText
+        android:id="@+id/edtSoLuot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập số lượt gốc (1-9)"
+        android:inputType="numberDecimal|numberSigned" />
+    <Button
+        android:id="@+id/btnThem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Thêm thẻ"    />
+    <TextView
+        android:id="@+id/txtDangChon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chưa chọn thẻ nào"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:padding="10dp"  />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvThe"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp" />
+
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>
